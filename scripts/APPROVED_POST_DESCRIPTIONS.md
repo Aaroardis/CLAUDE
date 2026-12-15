@@ -57,6 +57,17 @@ And then book a Welcome Call at https://aaroardis.com/
 
 ---
 
+## 3. The Future of Love / Carousel Caption
+**Status:** Final copy, spelling-checked Dec 14 2026 (publish status not confirmed)
+**Audience:** All
+**CTA:** Welcome Call
+**Format:** Instagram carousel caption for the three-page Future of Love poster set
+
+The Future of Love is something we’re all building, together - whether or not we do it with intention and awareness... so can we all take a beat to imagine how love can and should improve in our individual lives, our society, and the world? For me... I think The Future of Love is built on skills that we can learn, practice, and hone! And that’s exciting. Because we can begin today. Right now, we can craft better questions and show up to love with more inquiry about what would authentically serve. We can be brave and - with kindness - say what’s real. We can be more soulful AND more somatically present when it comes to the sexy stuff. And we can learn to welcome love and release love with tenderness and gratitude - and that takes some serious emotional courage sometimes. Let’s craft The Future of Love like it’s something we collectively care about. You in? Great. Follow along please leave a little love if this vision moves you. Love, Aaro.
+...And of course I’m here with a Welcome Call if and when you want to welcome some nurturing support into your relational world.
+
+---
+
 ## Patterns Confirmed Across Approved Descriptions
 
 - Open with direct "you" address inside the first sentence or two
